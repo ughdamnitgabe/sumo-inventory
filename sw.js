@@ -1,6 +1,7 @@
 /* Sumo service worker: web pushes + app-shell caching (2026-12-15 perf).
  * Push/notificationclick handlers below are unchanged. Caching is narrow:
- * cache-first ONLY for same-origin app.js/styles.css carrying the ?v=
+ * cache-first ONLY for same-origin app.js/styles.css/lang-<code>.js
+ * carrying the ?v=
  * version stamp (immutable per APP_V), network-first for navigations with
  * a cached-index fallback. Cross-origin and Supabase/API requests are
  * never intercepted. Bump SHELL_V together with APP_V in index.html on
@@ -8,7 +9,7 @@
  * Served from the site root (deployed as repo-root sw.js); registration
  * resolves it against the served page, so both the custom domain and the
  * /sumo-inventory/ path work. */
-const SHELL_V = "20261215a";
+const SHELL_V = "20261215b";
 const SHELL_CACHE = "sumo-shell-" + SHELL_V;
 
 self.addEventListener("install", (event) => {
@@ -47,7 +48,8 @@ self.addEventListener("fetch", (event) => {
   try { url = new URL(req.url); } catch (e) { return; }
   if (url.origin !== self.location.origin) return; // never cache API/cross-origin
   const isVersionedAsset =
-    (url.pathname.endsWith("/app.js") || url.pathname.endsWith("/styles.css")) &&
+    (url.pathname.endsWith("/app.js") || url.pathname.endsWith("/styles.css") ||
+     /\/lang-(es|ko|id)\.js$/.test(url.pathname)) &&
     url.searchParams.has("v");
   if (isVersionedAsset) {
     // Immutable per version stamp: cache-first, fill on miss.
