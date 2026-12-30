@@ -581,7 +581,7 @@ window.__SUMO_LANG_KO__ = {
   "sched.whoCanWork": "이 근무 가능자",
   "sched.enterTimesFirst": "먼저 시작/종료 시간을 입력하세요",
   "sched.noCandidates": "이 근무가 가능한 사람이 없습니다",
-  "sched.assignedTo": "배정 대상",
+  "sched.assignedTo": "배정 대상", "sched.shiftMovedTo": "{name}에게 근무 이동됨",
   "sched.pickSomeone": "아래 목록에서 선택하세요",
   "sched.addOpenShift": "열린 근무 추가",
   "sched.requestOff": "휴무 신청",

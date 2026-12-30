@@ -9,7 +9,7 @@
  * Served from the site root (deployed as repo-root sw.js); registration
  * resolves it against the served page, so both the custom domain and the
  * /sumo-inventory/ path work. */
-const SHELL_V = "20261226a";
+const SHELL_V = "20261230a";
 const SHELL_CACHE = "sumo-shell-" + SHELL_V;
 
 self.addEventListener("install", (event) => {

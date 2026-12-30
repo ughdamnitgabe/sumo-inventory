@@ -398,7 +398,7 @@ window.__SUMO_LANG_ES__ = {
   "sched.station": "Estación", "sched.note": "Nota",
   "sched.viewGroups": "Grupos", "sched.viewEmployees": "Empleados", "sched.viewLabel": "Vista del horario",
   "sched.whoCanWork": "Quién puede cubrir este turno", "sched.enterTimesFirst": "Pon hora de inicio y fin primero",
-  "sched.noCandidates": "Nadie disponible para este turno", "sched.assignedTo": "Asignado a",
+  "sched.noCandidates": "Nadie disponible para este turno", "sched.assignedTo": "Asignado a", "sched.shiftMovedTo": "Turno movido a {name}",
   "sched.pickSomeone": "Elige a alguien de la lista", "sched.addOpenShift": "Añadir turno abierto",
   "sched.requestOff": "Pedir día libre", "sched.reason": "Motivo",
   "sched.from": "Desde", "sched.to": "Hasta", "sched.deny": "Denegar",

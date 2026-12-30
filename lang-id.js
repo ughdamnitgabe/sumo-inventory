@@ -655,7 +655,7 @@ window.__SUMO_LANG_ID__ = {
   "sched.whoCanWork": "Siapa yang dapat mengerjakan ini",
   "sched.enterTimesFirst": "Masukkan waktu mulai dan selesai dulu",
   "sched.noCandidates": "Tidak ada yang tersedia untuk shift ini",
-  "sched.assignedTo": "Ditugaskan kepada",
+  "sched.assignedTo": "Ditugaskan kepada", "sched.shiftMovedTo": "Shift dipindah ke {name}",
   "sched.pickSomeone": "Pilih seseorang dari daftar di bawah",
   "sched.addOpenShift": "Tambah shift terbuka",
   "sched.requestOff": "Minta libur",
